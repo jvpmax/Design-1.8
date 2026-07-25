@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area da Solicitação</title>
+    <link rel="stylesheet" href="soli.css">
+</head>
+<body>
+
+    <H1>Ficha de Solicitação</H1>
+
+    <form id="form1">
+        <div id="item">
+
+             <label for="solic">solicitante</label><br>
+             <input type="email" id="solic">
+
+        </div>
+
+        <div id="opcao">
+            <div>
+                <label for="area">Area Solicitado</label>
+                <select id="area" name="servi">
+                    <option value="" disabled selected>Selecione...</option>
+                    <option value="opcao1">Workplace</option>
+                    <option value="opcao2">HelpDesk</option>
+                </select>
+
+                <label for="serv">Necessidade</label>
+                    <select name="serv" id="servi">
+                        <option value=""disabled selected>Selecione...</option>
+                        <option value="opcao1">Instalação</option>
+                        <option value="opcao2">Desinstalação</option>      
+                </select>
+            </div>
+
+        </div>
+
+        <div id="texto">
+                <label for="desc">Descrição:</label><br>
+                <input type="text" id="desc">
+            
+        </div>
+    </form>
+    <div>
+    <a href="index.html">
+            <button type="button"> <<< </button>
+        </a>
+        
+        <a href="">
+            <button type="button"> Enviar </button>
+        </a>
+   </div>
+</body>
+</html>

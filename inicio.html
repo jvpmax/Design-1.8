@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ficha do tecnico</title>
+    <link rel="stylesheet" href="inic.css">
+
+</head>
+<body>
+
+    <div class="logo-container">
+        <img src="img/ini.png" alt="imagem para iniciar">
+    </div>
+
+    <form id="form1">
+        <h1>Dados do Atendimento</h1>
+        
+        <div class="linha-campos">
+            <div class="campo-grupo">
+                <label for="quem">Solicitado por:</label>
+                <input type="text" id="quem">
+            </div>
+            <div class="campo-grupo">
+                <label for="tec">Técnico:</label>
+                <input type="text" id="tec">
+            </div>
+        </div>
+
+        <div class="secao-ocorrencias">
+            <h2 class="titulo-secao">Opção de Ocorrência</h2>
+            <div class="grid-checkboxes">
+                <div class="opcao-check">
+                    <input type="checkbox" id="FalhadeHardware">
+                    <label for="FalhadeHardware">Falha de hardware</label>
+                </div>
+                <div class="opcao-check">
+                    <input type="checkbox" id="MauUso">
+                    <label for="MauUso">Mau uso</label>
+                </div>
+                <div class="opcao-check">
+                    <input type="checkbox" id="upgrade">
+                    <label for="upgrade">Upgrade</label>
+                </div>
+                <div class="opcao-check">
+                    <input type="checkbox" id="desligado">
+                    <label for="desligado">Desligamento</label>
+                </div>
+                <div class="opcao-check">
+                    <input type="checkbox" id="suporte">
+                    <label for="suporte">Suporte de software</label>
+                </div>
+            </div>
+
+        </div>
+    </form>
+
+    <form id="form2">
+        <h2 class="titulo-secao">Opção de Resolução</h2>
+
+        <div class="grid-checkboxes">
+            <div class="opcao-check">
+                <input type="checkbox" id="instalacao">
+                <label for="instalacao">Instalação/desinstalação de software</label>
+            </div>
+            <div class="opcao-check">
+                <input type="checkbox" id="Atualizacao">
+                <label for="Atualizacao">Atualização de Driver</label>
+            </div>
+            <div class="opcao-check">
+                <input type="checkbox" id="Formatacao">
+                <label for="Formatacao">Formatação</label>
+            </div>
+            <div class="opcao-check">
+                <input type="checkbox" id="troca">
+                <label for="Troca">Troca de Máquina</label>
+            </div>
+            <div class="opcao-check">
+                <input type="checkbox" id="upgrade2">
+                <label for="upgrade2">Upgrade de hardware</label>
+            </div>
+            
+            <div class="opcao-check">
+                <input type="checkbox" id="man">
+                <label for="man">Manutenção</label>
+            </div>
+        </div>
+
+    </form>
+
+    <form id="form3" class="form-base">
+
+        <h2 class="dde"> dados dos envolvidos</h2>
+
+        <div class="linha-campos">
+            <div class="campo-grupo">
+                <label for="opcoes">Modelo da Máquina:</label>
+                <select id="opcoes" name="opcoes">
+                    <option value="" disabled selected>Selecione...</option>
+                    <option value="opcao1">T480</option>
+                    <option value="opcao2">T490</option>
+                    <option value="opcao3">E14</option>
+                    <option value="opcao4">5440</option>
+                    <option value="opcao5">5450</option>
+                    <option value="opcao6">MacBook</option>
+                </select>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="NS">Número de Série:</label>
+                <input type="text" id="NS">
+            </div>
+        </div>
+
+        <div class="linha-campos">
+            <div class="campo-grupo">
+                <label for="cluster">Cluster:</label>
+                <select id="cluster" name="cluster">
+                    <option value="" disabled selected>Selecione...</option>
+                    <option value="opcao1">Administrativo</option>
+                    <option value="opcao2">Call Center</option>
+                </select>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="loc">Local de Atendimento:</label>
+                <input type="text" id="loc">
+            </div>
+        </div>
+
+          <div class="campo-descricao">
+            <label for="descr">Descrição:</label>
+            <input type="text" id="descr">
+        </div>
+    </form>
+
+    <div class="container-botao">
+        <a href="index.html" id="voltar">
+            <button type="button"><<<</button>
+        </a>
+    
+        <a href="">
+            <button type="button"> Enviar </button>
+        </a>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+h1 {
+    font-size: 60px;
+    text-align: center;
+    color: aliceblue;
+}
+
+h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue; /* Garante visibilidade no fundo escuro */
+}
+p{
+    text-align: left;
+}
+#form1 div {
+    width: 800px;
+    margin: 90px auto;
+    background: rgba(17, 17, 17, 0.801);
+    text-align: center;
+    color: rgb(240, 239, 239);
+    padding: 100px;
+    border-radius: 15px;
+    box-shadow: 0 0 27px rgb(57, 1, 131);
+    gap: 20px;
+    font-size: 20px;
+}
+
+#form2 {
+    text-align: center;
+    color: #fff;
+    font-size: 17px;
+}
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgb(1, 19, 48), #220035); 
+    position: relative;
+    color: #fff;
+}
+
+#info {
+    width: 200px;
+    margin: 50px auto;
+    text-align: center;
+    padding: 10px;
+    gap: 40px;
+    font-size: 20px;
+
+    display: flex;           
+    flex-direction: row;      /* Organiza linha (horizontal) */
+    justify-content: center;  /* Centraliza  */
+    align-items: center;      /* Alinha verticalmente */
+    gap: 30px;
+
+}
+
+#info div h2 {
+    text-align: center;
+    color: rgb(220, 220, 220); /* Clareado para dar contraste */
+
+    display: inline-block;
+}
+
+#voltar {
+    border-radius: 80px;
+    width: 80px;
+    padding: 15px;
+    text-align: center;
+    background: linear-gradient(rgb(85, 108, 240), rgb(0, 0, 0));
+    box-shadow: 0px 0px 30px rgb(96, 116, 230);
+    border: none;
+    color: aliceblue;
+    cursor: pointer;
+    font-size: 30px;
+    
+    /* Configuração para flutuar fixo na tela */
+    position: fixed;
+    top: 250px;
+    left: 20px;
+    z-index: 999; 
+}
+
+#voltar:hover {
+    background: linear-gradient(rgb(255, 196, 0), black);
+    box-shadow: 0 0 30px white;
+}
+
+img {
+    width: 80px;
+    padding: 15px;
+    filter: drop-shadow(0 0 15px rgb(101, 99, 190));
+}
+
+/* BOTÕES EXPANSÍVEIS  */
+
+.botao-expansivel {
+    background: linear-gradient(180deg, black, blue);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 20px; /* Padding reduzido */
+    cursor: pointer;
+    
+    /* LARGURA E ALTURA */
+    width: 700px; /*largura*/
+    height: 65px; /* Altura padrão */
+    margin: 15px auto; /* Centraliza na tela */
+    
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-sizing: border-box; /* Impede que o padding aumente o tamanho total do botão */
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Esconde o conteúdo */
+.conteudo-escondido {
+    background: transparent;
+    text-align: center;
+    max-height: 0;
+    width: 100%;
+    opacity: 0;
+    transition: all 0.4s ease;
+    font-size: 14px;
+    color: #ccc;
+    margin-top: 0;
+}
+
+/* Efeito de passar o mouse*/
+.botao-expansivel:hover {
+    background: black;
+    width: 700px; /* largura */
+    height: auto; /* altura */
+    box-shadow: 0 0 25px rgba(80, 2, 224, 0.8);
+    min-height: 100px;
+}
+
+/* Faz o texto aparecer*/
+.botao-expansivel:hover .conteudo-escondido {
+    max-height: 140px; /* Dá espaço do texto */
+    opacity: 1; 
+    margin-top: 15px;
+    max-height: 1000px;
+}

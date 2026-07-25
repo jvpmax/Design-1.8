@@ -1,0 +1,279 @@
+
+body{   
+margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #181111,rgb(172, 141, 2));
+    background-repeat: no-repeat;/* Evita que o fundo se repita */
+    background-attachment: fixed; /* mantém o gradiente fixo na tela  */
+    position: relative;
+    color: #fff;
+}
+
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 42px;
+}
+
+/* Elementos de layout  */
+div {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+
+/* ==========================================
+   2. FORMS
+   ========================================== */
+#form1, #form2 {
+    width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(87, 87, 84);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: rgb(71, 71, 71, 0.89);
+}
+
+#form2 {
+    box-shadow: 0 0 15px rgb(122, 122, 122); /* Sombra diferente para o form2 */
+}
+
+/* Divs */
+#form1 div, #form2 div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+#form1 h2, #form2 h2, #form3 h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   3. LABELS
+   ========================================== */
+#form1 label, #form2 label {
+    margin-right: 20px;
+    font-size: 18px;
+}
+
+/* Buttons */
+#form1 input[type="checkbox"], #form1 input[type="radio"],
+#form2 input[type="checkbox"], #form2 input[type="radio"] {
+    margin: 0 5px; 
+    height: 18px;
+    width: 18px;
+    cursor: pointer;
+}
+
+/* Campos de Texto, E-mail e Data */
+input[type="text"],
+input[type="date"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; 
+}
+
+/* Caixa de texto */
+textarea {
+    width: 100%;
+    height: 120px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+    resize: none;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   4. BOTÕES 
+   ========================================== */
+button {
+    display: block;
+    width: 200px;
+    margin: 30px auto 0;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+     background: linear-gradient(rgb(163, 139, 1),rgb(99, 48, 0));
+    color: rgb(190, 190, 190);
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 17px rgb(163, 163, 163);
+}
+
+button:hover {
+     background: linear-gradient(black, silver);
+    box-shadow: 0 0 18px rgb(187, 187, 185);
+    color: aliceblue;
+}
+
+/* Botão Voltar */
+.botao-voltar {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgb(211, 211, 210);
+    color: rgb(5, 5, 5);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 40px;
+    box-shadow: 0 4px 6px rgba(226, 226, 226, 0.1);
+    transition: background 0.3s ease;
+}
+
+.botao-voltar:hover {
+     box-shadow: 0 0 45px rgba(219, 219, 219, 0.6);
+}
+
+/* ==========================================
+   5. logo
+   ========================================== */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    width: 100%;
+    
+}
+
+.logo-container img {
+    max-width: 200px;
+    height: auto;
+    box-shadow: 0 0 20px yellow;
+}
+
+/* ==========================================
+   BASE DOS FORMULÁRIOS
+   ========================================== */
+#form1, #form2, #form3 {
+    width: 750px;
+    max-width: 90%;
+    margin: 30px auto;
+    background: linear-gradient(black, rgb(204, 156, 0));
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(187, 187, 186);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    color: beige;
+    box-sizing: border-box; /* Garante que padding não deforma o tamanho total */
+}
+
+/* deixa alinhado*/
+.linha-campos {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Bloco vertical: Label em cima, Input/Select embaixo */
+.campo-grupo {
+    flex: 1; /* arruma o espaço horizontal*/
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-grupo label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* ==========================================
+   PADRONIZAÇÃO DE INPUTS E SELECTS
+   ========================================== */
+input[type="text"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: white;
+    color: #333;
+    height: 45px; /* Força uma altura idêntica para inputs e caixas de seleção */
+}
+
+/* ==========================================
+   LINHA DE CHECKBOXES CENTRADOS
+   ========================================== */
+.linha-checkboxes-simples {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* Espaço generoso entre as duas opções */
+    width: 100%;
+    margin: 5px 0;
+}
+
+.opcao-check {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Espaço entre o quadrado do checkbox e o texto descritivo */
+}
+
+.opcao-check label {
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.opcao-check input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    margin: 0;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Estilização do conteúdo por cima */
+.conteudo {
+  position: relative;
+  z-index: 1; /* Garante que o texto fique na frente do vídeo */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4); /* Uma camada preta semi-transparente para dar contraste ao texto */
+}
+
